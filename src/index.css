@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AYUSH-Twin RituSense Design System
+   A calm, clinical healthcare palette with Ayurvedic warmth */
+
+@layer base {
+  :root {
+    /* Core Healthcare Palette */
+    --background: 150 20% 98%;
+    --foreground: 200 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 200 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 25% 15%;
+
+    /* Primary: Deep Teal - Trust & Healing */
+    --primary: 172 66% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Sage Green - Balance & Nature */
+    --secondary: 145 20% 92%;
+    --secondary-foreground: 172 66% 25%;
+
+    /* Muted: Soft Sage */
+    --muted: 150 15% 94%;
+    --muted-foreground: 200 15% 45%;
+
+    /* Accent: Warm Amber - Energy & Vitality */
+    --accent: 35 90% 55%;
+    --accent-foreground: 35 90% 15%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 15% 88%;
+    --input: 150 15% 88%;
+    --ring: 172 66% 35%;
+
+    --radius: 0.75rem;
+
+    /* Dosha Colors */
+    --vata: 220 70% 50%;
+    --vata-light: 220 70% 95%;
+    --vata-foreground: 220 70% 20%;
+
+    --pitta: 25 95% 53%;
+    --pitta-light: 25 95% 95%;
+    --pitta-foreground: 25 95% 20%;
+
+    --kapha: 145 55% 42%;
+    --kapha-light: 145 55% 95%;
+    --kapha-foreground: 145 55% 15%;
+
+    /* Risk Levels */
+    --risk-low: 145 60% 45%;
+    --risk-medium: 45 93% 47%;
+    --risk-high: 0 72% 51%;
+
+    /* Seasonal Colors */
+    --season-spring: 145 55% 50%;
+    --season-summer: 35 90% 55%;
+    --season-monsoon: 210 80% 50%;
+    --season-autumn: 25 75% 50%;
+    --season-winter: 200 60% 50%;
+    --season-late-winter: 230 50% 55%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(172 66% 35%), hsl(172 66% 45%));
+    --gradient-vata: linear-gradient(135deg, hsl(220 70% 50%), hsl(240 60% 55%));
+    --gradient-pitta: linear-gradient(135deg, hsl(25 95% 53%), hsl(35 90% 55%));
+    --gradient-kapha: linear-gradient(135deg, hsl(145 55% 42%), hsl(160 50% 50%));
+    --gradient-hero: linear-gradient(135deg, hsl(172 66% 35%) 0%, hsl(145 55% 42%) 50%, hsl(35 90% 55%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(150 20% 98%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.07), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.04);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.08), 0 8px 10px -6px rgb(0 0 0 / 0.04);
+    --shadow-dosha: 0 8px 30px -5px;
+
+    /* Sidebar */
+    --sidebar-background: 150 20% 98%;
+    --sidebar-foreground: 200 25% 25%;
+    --sidebar-primary: 172 66% 35%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 145 20% 92%;
+    --sidebar-accent-foreground: 172 66% 25%;
+    --sidebar-border: 150 15% 88%;
+    --sidebar-ring: 172 66% 35%;
+  }
+
+  .dark {
+    --background: 200 25% 8%;
+    --foreground: 150 15% 95%;
+
+    --card: 200 25% 12%;
+    --card-foreground: 150 15% 95%;
+
+    --popover: 200 25% 12%;
+    --popover-foreground: 150 15% 95%;
+
+    --primary: 172 60% 45%;
+    --primary-foreground: 200 25% 8%;
+
+    --secondary: 200 20% 18%;
+    --secondary-foreground: 150 15% 90%;
+
+    --muted: 200 20% 18%;
+    --muted-foreground: 150 15% 60%;
+
+    --accent: 35 85% 50%;
+    --accent-foreground: 35 85% 95%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 200 20% 20%;
+    --input: 200 20% 20%;
+    --ring: 172 60% 45%;
+
+    --vata-light: 220 70% 20%;
+    --pitta-light: 25 95% 20%;
+    --kapha-light: 145 55% 20%;
+
+    --sidebar-background: 200 25% 10%;
+    --sidebar-foreground: 150 15% 90%;
+    --sidebar-primary: 172 60% 45%;
+    --sidebar-primary-foreground: 200 25% 8%;
+    --sidebar-accent: 200 20% 18%;
+    --sidebar-accent-foreground: 150 15% 90%;
+    --sidebar-border: 200 20% 20%;
+    --sidebar-ring: 172 60% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .dosha-indicator {
+    @apply rounded-full transition-all duration-500 ease-out;
+  }
+
+  .dosha-vata {
+    background: linear-gradient(135deg, hsl(var(--vata)), hsl(240 60% 55%));
+    box-shadow: var(--shadow-dosha) hsl(var(--vata) / 0.3);
+  }
+
+  .dosha-pitta {
+    background: linear-gradient(135deg, hsl(var(--pitta)), hsl(35 90% 55%));
+    box-shadow: var(--shadow-dosha) hsl(var(--pitta) / 0.3);
+  }
+
+  .dosha-kapha {
+    background: linear-gradient(135deg, hsl(var(--kapha)), hsl(160 50% 50%));
+    box-shadow: var(--shadow-dosha) hsl(var(--kapha) / 0.3);
+  }
+
+  .risk-indicator-low {
+    @apply bg-green-100 text-green-800 border-green-200;
+  }
+
+  .risk-indicator-medium {
+    @apply bg-amber-100 text-amber-800 border-amber-200;
+  }
+
+  .risk-indicator-high {
+    @apply bg-red-100 text-red-800 border-red-200;
+  }
+
+  .card-elevated {
+    @apply bg-card rounded-xl border shadow-md hover:shadow-lg transition-shadow duration-300;
+  }
+
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-sm rounded-xl border border-white/20 shadow-lg;
+  }
+
+  .section-title {
+    @apply text-2xl font-semibold text-foreground tracking-tight;
+    font-family: 'Playfair Display', serif;
+  }
+
+  .disclaimer-banner {
+    @apply bg-amber-50 border border-amber-200 rounded-lg p-3 text-amber-800 text-sm;
+  }
+}
+
+@layer utilities {
+  .animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  .text-gradient-primary {
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--kapha)) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .bg-gradient-subtle {
+    background: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--muted)) 100%);
+  }
+}
